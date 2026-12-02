@@ -1,7 +1,7 @@
 
 import { User } from "../types";
 
-const API_BASE_URL = "http://localhost:8000/api";
+const API_BASE_URL = "https://ai-meeting-tracker-otok.onrender.com/api";
 const STORAGE_KEY = "ai_tracker_auth_user";
 const TOKEN_KEY = "ai_tracker_access_token";
 
