@@ -1,0 +1,388 @@
+[
+  {
+    "meeting_id": "API_M001",
+    "reference_date": "2026-09-05",
+    "recorded_at": "2026-10-02T13:24:16.796891",
+    "participants": [
+      "Rahul"
+    ],
+    "transcript_segment_count": 2,
+    "transcript": [
+      {
+        "segment_id": "chunk-001",
+        "speaker": "Rahul",
+        "timestamp": "00:01:00",
+        "text": "I will develop the login module."
+      },
+      {
+        "segment_id": "chunk-002",
+        "speaker": "Rahul",
+        "timestamp": "00:05:00",
+        "text": "Authentication functionality is 50 percent complete."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "task_id": "T001",
+        "description": "develop the login module",
+        "aliases": [
+          "develop the login module",
+          "Authentication functionality"
+        ],
+        "owner": "Rahul",
+        "current_state": "IN_PROGRESS",
+        "progress": 50,
+        "deadline": null,
+        "risk_level": "LOW",
+        "risk_reasons": [
+          "task is progressing normally"
+        ],
+        "match_confidence": 0.9,
+        "evidence": [
+          {
+            "meeting_id": "API_M001",
+            "speaker": "Rahul",
+            "timestamp": "00:01:00",
+            "text": "I will develop the login module."
+          },
+          {
+            "meeting_id": "API_M001",
+            "speaker": "Rahul",
+            "timestamp": "00:05:00",
+            "text": "Authentication functionality is 50 percent complete."
+          }
+        ],
+        "state_history": [
+          {
+            "state": "ASSIGNED",
+            "meeting_id": "API_M001",
+            "timestamp": "00:01:00",
+            "speaker": "Rahul"
+          },
+          {
+            "state": "IN_PROGRESS",
+            "meeting_id": "API_M001",
+            "timestamp": "00:05:00",
+            "speaker": "Rahul"
+          }
+        ],
+        "deadline_history": [],
+        "repeated_unresolved_task": false
+      }
+    ],
+    "extracted_decisions": [],
+    "dependencies": [],
+    "state_updates": [],
+    "processing_status": "completed"
+  },
+  {
+    "meeting_id": "M001",
+    "reference_date": "2026-10-18",
+    "recorded_at": "2026-10-18T14:26:04.332826",
+    "participants": [
+      "Manager",
+      "Rahul"
+    ],
+    "transcript_segment_count": 4,
+    "transcript": [
+      {
+        "segment_id": "seg-001",
+        "speaker": "Manager",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module by October 22."
+      },
+      {
+        "segment_id": "seg-002",
+        "speaker": "Manager",
+        "timestamp": "00:00:10",
+        "text": "Priya must complete the authentication API by October 20."
+      },
+      {
+        "segment_id": "seg-003",
+        "speaker": "Manager",
+        "timestamp": "00:00:20",
+        "text": "Rahul cannot finish the login module until Priya completes the authentication API."
+      },
+      {
+        "segment_id": "seg-004",
+        "speaker": "Rahul",
+        "timestamp": "00:00:30",
+        "text": "I have started the login module, and it is about 40 percent complete."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "task_id": "T001",
+        "description": "develop the login module",
+        "aliases": [
+          "develop the login module",
+          "Authentication functionality"
+        ],
+        "owner": "Rahul",
+        "current_state": "IN_PROGRESS",
+        "progress": 50,
+        "deadline": "2026-10-22",
+        "risk_level": "MEDIUM",
+        "risk_reasons": [
+          "repeatedly discussed across meetings without progress"
+        ],
+        "match_confidence": 0.9,
+        "evidence": [
+          {
+            "meeting_id": "API_M001",
+            "speaker": "Rahul",
+            "timestamp": "00:01:00",
+            "text": "I will develop the login module."
+          },
+          {
+            "meeting_id": "API_M001",
+            "speaker": "Rahul",
+            "timestamp": "00:05:00",
+            "text": "Authentication functionality is 50 percent complete."
+          },
+          {
+            "meeting_id": "M001",
+            "speaker": "Unknown",
+            "timestamp": "00:00:00",
+            "text": "Rahul will develop the login module."
+          },
+          {
+            "meeting_id": "M001",
+            "speaker": "Unknown",
+            "timestamp": "00:00:00",
+            "text": "Rahul will develop the login module."
+          },
+          {
+            "meeting_id": "M001",
+            "speaker": "Manager",
+            "timestamp": "00:00:00",
+            "text": "Rahul will develop the login module by October 22."
+          }
+        ],
+        "state_history": [
+          {
+            "state": "ASSIGNED",
+            "meeting_id": "API_M001",
+            "timestamp": "00:01:00",
+            "speaker": "Rahul"
+          },
+          {
+            "state": "IN_PROGRESS",
+            "meeting_id": "API_M001",
+            "timestamp": "00:05:00",
+            "speaker": "Rahul"
+          },
+          {
+            "state": "ASSIGNED",
+            "meeting_id": "M001",
+            "timestamp": "00:00:00",
+            "speaker": "Unknown"
+          }
+        ],
+        "deadline_history": [
+          {
+            "deadline": "2026-10-22",
+            "meeting_id": "M001",
+            "meeting_date": "2026-10-18",
+            "change_type": "initial",
+            "evidence": "Rahul will develop the login module by October 22."
+          }
+        ],
+        "repeated_unresolved_task": true
+      },
+      {
+        "task_id": "T002",
+        "description": "and it",
+        "aliases": [
+          "and it"
+        ],
+        "owner": null,
+        "current_state": "IN_PROGRESS",
+        "progress": 40,
+        "deadline": null,
+        "risk_level": "LOW",
+        "risk_reasons": [
+          "task is progressing normally"
+        ],
+        "match_confidence": 0.9,
+        "evidence": [
+          {
+            "meeting_id": "M001",
+            "speaker": "Rahul",
+            "timestamp": "00:00:30",
+            "text": "I have started the login module, and it is about 40 percent complete."
+          }
+        ],
+        "state_history": [
+          {
+            "state": "IN_PROGRESS",
+            "meeting_id": "M001",
+            "timestamp": "00:00:30",
+            "speaker": "Rahul"
+          }
+        ],
+        "deadline_history": [],
+        "repeated_unresolved_task": false
+      }
+    ],
+    "extracted_decisions": [],
+    "dependencies": [],
+    "state_updates": [],
+    "processing_status": "completed"
+  },
+  {
+    "meeting_id": "MTG-5345",
+    "reference_date": "2026-09-17",
+    "recorded_at": "2026-10-23T14:19:05.215956",
+    "participants": [
+      "Daniel",
+      "Maya"
+    ],
+    "transcript_segment_count": 3,
+    "transcript": [
+      {
+        "segment_id": "MTG-5345-txt-001",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "text": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30."
+      },
+      {
+        "segment_id": "MTG-5345-txt-002",
+        "speaker": "Maya",
+        "timestamp": "00:02:15",
+        "text": "The final dashboard design depends on Leo providing the brand assets."
+      },
+      {
+        "segment_id": "MTG-5345-txt-003",
+        "speaker": "Daniel",
+        "timestamp": "00:03:30",
+        "text": "We decided to deploy to staging this Friday."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "extraction_id": "EXT-MTG-5345-txt-001-task-MTG-5345-txt-001-1",
+        "task_name": "turn those wireframes into the final dashboard design",
+        "identified_owner": "Maya",
+        "deadline": "2026-09-30",
+        "proposed_status": "Assigned",
+        "confidence_score": 90,
+        "needs_review": false,
+        "matched_existing_task_id": null,
+        "confirmed": false,
+        "meeting_id": "MTG-5345"
+      },
+      {
+        "extraction_id": "EXT-MTG-5345-txt-002-task-MTG-5345-txt-002-1",
+        "task_name": "final dashboard design",
+        "identified_owner": "Not identified",
+        "deadline": "Not specified",
+        "proposed_status": "Assigned",
+        "confidence_score": 91,
+        "needs_review": true,
+        "matched_existing_task_id": "T003",
+        "confirmed": false,
+        "meeting_id": "MTG-5345"
+      }
+    ],
+    "extracted_decisions": [
+      {
+        "decision_id": "decision-MTG-5345-txt-003-1",
+        "description": "We decided to deploy to staging this Friday.",
+        "source_segment_id": "MTG-5345-txt-003",
+        "meeting_id": "MTG-5345",
+        "speaker": "Daniel",
+        "timestamp": "00:03:30"
+      }
+    ],
+    "dependencies": [
+      {
+        "source_task_id": "T003",
+        "target_task_id": "Leo providing the brand assets",
+        "relationship": "depends_on"
+      }
+    ],
+    "state_updates": [],
+    "processing_status": "completed"
+  },
+  {
+    "meeting_id": "M-API-01",
+    "reference_date": "2026-09-17",
+    "recorded_at": "2026-10-30T08:51:49.641304",
+    "participants": [
+      "Daniel",
+      "Maya"
+    ],
+    "transcript_segment_count": 3,
+    "transcript": [
+      {
+        "segment_id": "M-API-01-txt-001",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "text": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30."
+      },
+      {
+        "segment_id": "M-API-01-txt-002",
+        "speaker": "Maya",
+        "timestamp": "00:02:15",
+        "text": "The final dashboard design depends on Leo providing the brand assets."
+      },
+      {
+        "segment_id": "M-API-01-txt-003",
+        "speaker": "Daniel",
+        "timestamp": "00:03:30",
+        "text": "We decided to deploy to staging this Friday."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "extraction_id": "EXT-M-API-01-txt-001-task-M-API-01-txt-001-1",
+        "task_name": "turn those wireframes into the final dashboard design",
+        "description": "turn those wireframes into the final dashboard design",
+        "identified_owner": "Maya",
+        "deadline": "2026-09-30",
+        "contract_deadline": "2026-09-30",
+        "proposed_status": "Assigned",
+        "confidence_score": 100,
+        "needs_review": false,
+        "matched_existing_task_id": "T003",
+        "confirmed": false,
+        "meeting_id": "M-API-01"
+      },
+      {
+        "extraction_id": "EXT-M-API-01-txt-002-task-M-API-01-txt-002-1",
+        "task_name": "final dashboard design",
+        "description": "final dashboard design",
+        "identified_owner": "Not identified",
+        "deadline": "Not specified",
+        "contract_deadline": "Not specified",
+        "proposed_status": "Assigned",
+        "confidence_score": 100,
+        "needs_review": true,
+        "matched_existing_task_id": "T003",
+        "confirmed": false,
+        "meeting_id": "M-API-01"
+      }
+    ],
+    "extracted_decisions": [
+      {
+        "decision_id": "decision-M-API-01-txt-003-1",
+        "description": "We decided to deploy to staging this Friday.",
+        "source_segment_id": "M-API-01-txt-003",
+        "meeting_id": "M-API-01",
+        "speaker": "Daniel",
+        "timestamp": "00:03:30"
+      }
+    ],
+    "dependencies": [
+      {
+        "source_task_id": "T003",
+        "target_task_id": "Leo providing the brand assets",
+        "relationship": "depends_on"
+      }
+    ],
+    "state_updates": [],
+    "processing_status": "Completed",
+    "status": "Confirmed"
+  }
+]

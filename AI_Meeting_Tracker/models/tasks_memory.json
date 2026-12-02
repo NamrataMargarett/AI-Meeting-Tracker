@@ -1,0 +1,187 @@
+[
+  {
+    "task_id": "T001",
+    "canonical_description": "develop the login module",
+    "description": "develop the login module",
+    "aliases": [
+      "develop the login module",
+      "complete the login page"
+    ],
+    "owner": "Rahul",
+    "project": "Default",
+    "created_meeting_id": "M001",
+    "current_state": "Assigned",
+    "state": "Assigned",
+    "current_progress": null,
+    "progress": null,
+    "current_deadline": "2026-12-10",
+    "deadline": "2026-12-10",
+    "priority": "MEDIUM",
+    "dependencies": [],
+    "depends_on": [],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "M001",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module.",
+        "evidence_type": "assignment",
+        "source_segment_id": "seg-001",
+        "confidence": 0.72
+      },
+      {
+        "meeting_id": "TEST001",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "text": "I will complete the login page by December 10.",
+        "evidence_type": "assignment",
+        "source_segment_id": "chunk-001",
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "M001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "seg-001",
+        "evidence": "Rahul will develop the login module.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "TEST001",
+        "meeting_date": "2026-12-02",
+        "state": "Assigned",
+        "source_segment_id": "chunk-001",
+        "evidence": "I will complete the login page by December 10.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "M001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "seg-001",
+        "evidence": "Rahul will develop the login module.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "TEST001",
+        "meeting_date": "2026-12-02",
+        "state": "Assigned",
+        "source_segment_id": "chunk-001",
+        "evidence": "I will complete the login page by December 10.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [
+      {
+        "deadline": "2026-12-10",
+        "meeting_id": "TEST001",
+        "meeting_date": "2026-12-02",
+        "change_type": "initial",
+        "evidence": "I will complete the login page by December 10."
+      }
+    ],
+    "owner_history": [
+      {
+        "owner": "Rahul",
+        "meeting_id": "M001"
+      }
+    ],
+    "confidence": 0.72,
+    "last_updated_meeting": "TEST001",
+    "created_at": "2026-12-02T12:17:15.376595",
+    "updated_at": "2026-12-02T12:18:34.379960",
+    "discussion_count": 2,
+    "unresolved_discussion_count": 1,
+    "repeated_unresolved_task": false
+  },
+  {
+    "task_id": "T002",
+    "canonical_description": "finish the database integration",
+    "description": "finish the database integration",
+    "aliases": [
+      "finish the database integration"
+    ],
+    "owner": "Priya",
+    "project": "Default",
+    "created_meeting_id": "TEST001",
+    "current_state": "Assigned",
+    "state": "Assigned",
+    "current_progress": null,
+    "progress": null,
+    "current_deadline": "2026-12-12",
+    "deadline": "2026-12-12",
+    "priority": "MEDIUM",
+    "dependencies": [],
+    "depends_on": [],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "TEST001",
+        "speaker": "Priya",
+        "timestamp": "00:00:00",
+        "text": "I will finish the database integration by December 12.",
+        "evidence_type": "assignment",
+        "source_segment_id": "chunk-002",
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "TEST001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "chunk-002",
+        "evidence": "I will finish the database integration by December 12.",
+        "speaker": "Priya",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "TEST001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "chunk-002",
+        "evidence": "I will finish the database integration by December 12.",
+        "speaker": "Priya",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [
+      {
+        "deadline": "2026-12-12",
+        "meeting_id": "TEST001",
+        "change_type": "initial",
+        "evidence": "I will finish the database integration by December 12."
+      }
+    ],
+    "owner_history": [
+      {
+        "owner": "Priya",
+        "meeting_id": "TEST001"
+      }
+    ],
+    "confidence": 0.9,
+    "last_updated_meeting": "TEST001",
+    "created_at": "2026-12-02T12:18:34.418076",
+    "updated_at": "2026-12-02T12:18:34.418076",
+    "discussion_count": 1,
+    "unresolved_discussion_count": 0,
+    "repeated_unresolved_task": false
+  }
+]

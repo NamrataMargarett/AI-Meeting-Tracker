@@ -1,0 +1,420 @@
+[
+  {
+    "task_id": "T001",
+    "canonical_description": "develop the login module",
+    "description": "develop the login module",
+    "aliases": [
+      "develop the login module",
+      "Authentication functionality"
+    ],
+    "owner": "Rahul",
+    "project": "Default",
+    "created_meeting_id": "API_M001",
+    "current_state": "In Progress",
+    "state": "In Progress",
+    "current_progress": {
+      "progress_value": 50,
+      "progress_label": "50%",
+      "progress_type": "explicit_percentage",
+      "confidence": 0.98
+    },
+    "progress": 50,
+    "current_deadline": "2026-10-22",
+    "deadline": "2026-10-22",
+    "priority": "MEDIUM",
+    "dependencies": [],
+    "depends_on": [],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "API_M001",
+        "speaker": "Rahul",
+        "timestamp": "00:01:00",
+        "text": "I will develop the login module.",
+        "evidence_type": "assignment",
+        "source_segment_id": "chunk-001",
+        "confidence": 0.9
+      },
+      {
+        "meeting_id": "API_M001",
+        "speaker": "Rahul",
+        "timestamp": "00:05:00",
+        "text": "Authentication functionality is 50 percent complete.",
+        "evidence_type": "state_update",
+        "source_segment_id": "chunk-002",
+        "confidence": 0.9
+      },
+      {
+        "meeting_id": "M001",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module.",
+        "evidence_type": "state_update",
+        "source_segment_id": "seg-001",
+        "confidence": 0.9
+      },
+      {
+        "meeting_id": "M001",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module.",
+        "evidence_type": "assignment",
+        "source_segment_id": "seg-001",
+        "confidence": 0.9
+      },
+      {
+        "meeting_id": "M001",
+        "speaker": "Manager",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module by October 22.",
+        "evidence_type": "assignment",
+        "source_segment_id": "seg-001",
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "API_M001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "chunk-001",
+        "evidence": "I will develop the login module.",
+        "speaker": "Rahul",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "API_M001",
+        "meeting_date": "2026-09-01",
+        "state": "In Progress",
+        "source_segment_id": "chunk-002",
+        "evidence": "Authentication functionality is 50 percent complete.",
+        "speaker": "Rahul",
+        "timestamp": "00:05:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "M001",
+        "meeting_date": "2026-09-17",
+        "state": "Assigned",
+        "source_segment_id": "seg-001",
+        "evidence": "Rahul will develop the login module.",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "API_M001",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "chunk-001",
+        "evidence": "I will develop the login module.",
+        "speaker": "Rahul",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "API_M001",
+        "meeting_date": "2026-09-01",
+        "state": "In Progress",
+        "source_segment_id": "chunk-002",
+        "evidence": "Authentication functionality is 50 percent complete.",
+        "speaker": "Rahul",
+        "timestamp": "00:05:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "M001",
+        "meeting_date": "2026-09-17",
+        "state": "Assigned",
+        "source_segment_id": "seg-001",
+        "evidence": "Rahul will develop the login module.",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [
+      {
+        "deadline": "2026-10-22",
+        "meeting_id": "M001",
+        "meeting_date": "2026-10-18",
+        "change_type": "initial",
+        "evidence": "Rahul will develop the login module by October 22."
+      }
+    ],
+    "owner_history": [
+      {
+        "owner": "Rahul",
+        "meeting_id": "API_M001"
+      }
+    ],
+    "confidence": 0.9,
+    "last_updated_meeting": "M001",
+    "created_at": "2026-10-02T13:24:16.590976",
+    "updated_at": "2026-10-18T14:26:04.307679",
+    "discussion_count": 5,
+    "unresolved_discussion_count": 1,
+    "repeated_unresolved_task": true
+  },
+  {
+    "task_id": "T002",
+    "canonical_description": "and it",
+    "description": "and it",
+    "aliases": [
+      "and it"
+    ],
+    "owner": null,
+    "project": "Default",
+    "created_meeting_id": "M001",
+    "current_state": "In_progress",
+    "state": "In_progress",
+    "current_progress": {
+      "progress_value": 40,
+      "progress_label": "40%",
+      "progress_type": "explicit_percentage",
+      "confidence": 0.98
+    },
+    "progress": 40,
+    "current_deadline": null,
+    "deadline": null,
+    "priority": "MEDIUM",
+    "dependencies": [],
+    "depends_on": [],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "M001",
+        "speaker": "Rahul",
+        "timestamp": "00:00:30",
+        "text": "I have started the login module, and it is about 40 percent complete.",
+        "evidence_type": "assignment",
+        "source_segment_id": "seg-004",
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "M001",
+        "meeting_date": "",
+        "state": "In_progress",
+        "source_segment_id": "seg-004",
+        "evidence": "I have started the login module, and it is about 40 percent complete.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:30",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "M001",
+        "meeting_date": "",
+        "state": "In_progress",
+        "source_segment_id": "seg-004",
+        "evidence": "I have started the login module, and it is about 40 percent complete.",
+        "speaker": "Rahul",
+        "timestamp": "00:00:30",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [],
+    "owner_history": [],
+    "confidence": 0.9,
+    "last_updated_meeting": "M001",
+    "created_at": "2026-10-18T14:26:04.330375",
+    "updated_at": "2026-10-18T14:26:04.330375",
+    "discussion_count": 1,
+    "unresolved_discussion_count": 0,
+    "repeated_unresolved_task": false
+  },
+  {
+    "task_id": "T003",
+    "canonical_description": "turn those wireframes into the final dashboard design",
+    "description": "turn those wireframes into the final dashboard design",
+    "aliases": [
+      "turn those wireframes into the final dashboard design",
+      "final dashboard design"
+    ],
+    "owner": "Maya",
+    "project": "Default",
+    "created_meeting_id": "MTG-5345",
+    "current_state": "Assigned",
+    "state": "Assigned",
+    "current_progress": null,
+    "progress": null,
+    "current_deadline": "2026-09-30",
+    "deadline": "2026-09-30",
+    "priority": "MEDIUM",
+    "dependencies": [
+      "Leo providing the brand assets"
+    ],
+    "depends_on": [
+      "Leo providing the brand assets"
+    ],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "MTG-5345",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "text": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "evidence_type": "assignment",
+        "source_segment_id": "MTG-5345-txt-001",
+        "confidence": 0.9
+      },
+      {
+        "meeting_id": "M-API-01",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "text": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "evidence_type": "assignment",
+        "source_segment_id": "M-API-01-txt-001",
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "MTG-5345",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "MTG-5345-txt-001",
+        "evidence": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "speaker": "Maya",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "M-API-01",
+        "meeting_date": "2026-09-17",
+        "state": "Assigned",
+        "source_segment_id": "M-API-01-txt-001",
+        "evidence": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "MTG-5345",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": "MTG-5345-txt-001",
+        "evidence": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "speaker": "Maya",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      },
+      {
+        "meeting_id": "M-API-01",
+        "meeting_date": "2026-09-17",
+        "state": "Assigned",
+        "source_segment_id": "M-API-01-txt-001",
+        "evidence": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30.",
+        "speaker": "Daniel",
+        "timestamp": "00:01:00",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [
+      {
+        "deadline": "2026-09-30",
+        "meeting_id": "MTG-5345",
+        "change_type": "initial",
+        "evidence": "Maya, please turn those wireframes into the final dashboard design. You will own that task, and it is due by September 30."
+      }
+    ],
+    "owner_history": [
+      {
+        "owner": "Maya",
+        "meeting_id": "MTG-5345"
+      }
+    ],
+    "confidence": 0.9,
+    "last_updated_meeting": "M-API-01",
+    "created_at": "2026-10-23T14:19:05.165877",
+    "updated_at": "2026-10-30T08:51:49.616513",
+    "discussion_count": 4,
+    "unresolved_discussion_count": 1,
+    "repeated_unresolved_task": true
+  },
+  {
+    "task_id": "T004",
+    "canonical_description": "turn those wireframes into the final dashboard design",
+    "description": "turn those wireframes into the final dashboard design",
+    "aliases": [
+      "turn those wireframes into the final dashboard design"
+    ],
+    "owner": "Maya",
+    "project": "Default",
+    "created_meeting_id": "M-API-01",
+    "current_state": "Assigned",
+    "state": "Assigned",
+    "current_progress": null,
+    "progress": null,
+    "current_deadline": "2026-09-30",
+    "deadline": "2026-09-30",
+    "priority": "MEDIUM",
+    "dependencies": [],
+    "depends_on": [],
+    "dependent_tasks": [],
+    "evidence": [
+      {
+        "meeting_id": "M-API-01",
+        "speaker": "Maya",
+        "timestamp": "00:00:00",
+        "text": "Human confirmed task from meeting M-API-01: turn those wireframes into the final dashboard design",
+        "evidence_type": "assignment",
+        "source_segment_id": null,
+        "confidence": 0.9
+      }
+    ],
+    "state_history": [
+      {
+        "meeting_id": "M-API-01",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": null,
+        "evidence": "Human confirmed task from meeting M-API-01: turn those wireframes into the final dashboard design",
+        "speaker": "Maya",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "history": [
+      {
+        "meeting_id": "M-API-01",
+        "meeting_date": "",
+        "state": "Assigned",
+        "source_segment_id": null,
+        "evidence": "Human confirmed task from meeting M-API-01: turn those wireframes into the final dashboard design",
+        "speaker": "Maya",
+        "timestamp": "00:00:00",
+        "uncertain": false
+      }
+    ],
+    "deadline_history": [
+      {
+        "deadline": "2026-09-30",
+        "meeting_id": "M-API-01",
+        "change_type": "initial",
+        "evidence": "Human confirmed task from meeting M-API-01: turn those wireframes into the final dashboard design"
+      }
+    ],
+    "owner_history": [
+      {
+        "owner": "Maya",
+        "meeting_id": "M-API-01"
+      }
+    ],
+    "confidence": 0.9,
+    "last_updated_meeting": "M-API-01",
+    "created_at": "2026-10-30T08:51:49.654463",
+    "updated_at": "2026-10-30T08:51:49.654463",
+    "discussion_count": 1,
+    "unresolved_discussion_count": 0,
+    "repeated_unresolved_task": false
+  }
+]

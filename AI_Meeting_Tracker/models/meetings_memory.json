@@ -1,0 +1,103 @@
+[
+  {
+    "meeting_id": "M001",
+    "reference_date": "2026-09-17",
+    "recorded_at": "2026-12-02T12:17:15.384915",
+    "participants": [
+      "Not identified"
+    ],
+    "transcript_segment_count": 1,
+    "transcript": [
+      {
+        "segment_id": "seg-001",
+        "speaker": "Unknown",
+        "timestamp": "00:00:00",
+        "text": "Rahul will develop the login module."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "extraction_id": "EXT-seg-001-task-seg-001-1",
+        "task_name": "develop the login module",
+        "description": "develop the login module",
+        "identified_owner": "Rahul",
+        "deadline": "Not specified",
+        "contract_deadline": "Not specified",
+        "proposed_status": "Assigned",
+        "confidence_score": 72,
+        "needs_review": true,
+        "matched_existing_task_id": null,
+        "confirmed": false,
+        "meeting_id": "M001"
+      }
+    ],
+    "extracted_decisions": [],
+    "dependencies": [],
+    "state_updates": [],
+    "processing_status": "completed"
+  },
+  {
+    "meeting_id": "TEST001",
+    "reference_date": "2026-12-02",
+    "recorded_at": "2026-12-02T12:18:34.423372",
+    "participants": [
+      "Priya",
+      "Rahul"
+    ],
+    "transcript_segment_count": 3,
+    "transcript": [
+      {
+        "segment_id": "chunk-001",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "text": "I will complete the login page by December 10."
+      },
+      {
+        "segment_id": "chunk-002",
+        "speaker": "Priya",
+        "timestamp": "00:00:00",
+        "text": "I will finish the database integration by December 12."
+      },
+      {
+        "segment_id": "chunk-003",
+        "speaker": "Rahul",
+        "timestamp": "00:00:00",
+        "text": "We need to test the application before December 15."
+      }
+    ],
+    "extracted_tasks": [
+      {
+        "extraction_id": "EXT-chunk-001-task-chunk-001-1",
+        "task_name": "complete the login page",
+        "description": "complete the login page",
+        "identified_owner": "Rahul",
+        "deadline": "2026-12-10",
+        "contract_deadline": "2026-12-10",
+        "proposed_status": "Assigned",
+        "confidence_score": 61,
+        "needs_review": true,
+        "matched_existing_task_id": "T001",
+        "confirmed": false,
+        "meeting_id": "TEST001"
+      },
+      {
+        "extraction_id": "EXT-chunk-002-task-chunk-002-1",
+        "task_name": "finish the database integration",
+        "description": "finish the database integration",
+        "identified_owner": "Priya",
+        "deadline": "2026-12-12",
+        "contract_deadline": "2026-12-12",
+        "proposed_status": "Assigned",
+        "confidence_score": 90,
+        "needs_review": false,
+        "matched_existing_task_id": null,
+        "confirmed": false,
+        "meeting_id": "TEST001"
+      }
+    ],
+    "extracted_decisions": [],
+    "dependencies": [],
+    "state_updates": [],
+    "processing_status": "completed"
+  }
+]

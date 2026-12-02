@@ -1,0 +1,310 @@
+{
+  "evaluation_timestamp": "2026-10-23T12:00:00",
+  "entity_resolution_25_pairs": {
+    "dataset_size": 25,
+    "true_positives": 12,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 13,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "accuracy": 1.0,
+    "details": [
+      {
+        "pair_id": "PAIR-001",
+        "mention": "develop authentication flow with JWT",
+        "canonical": "implement OAuth2 SSO Login Module",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.73,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-002",
+        "mention": "complete the dashboard UI layout",
+        "canonical": "turn wireframes into final dashboard design",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.61,
+        "verdict": "TP (Correct Match)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-003",
+        "mention": "integrate banking checkout endpoints",
+        "canonical": "build payment gateway API",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.51,
+        "verdict": "TP (Correct Match)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-004",
+        "mention": "host backend API on cloud staging cluster",
+        "canonical": "deploy backend server to staging",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.9,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-005",
+        "mention": "speed up Postgres DB queries with indexes",
+        "canonical": "optimize database query indexing",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.68,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-006",
+        "mention": "implement alerts and email notification worker",
+        "canonical": "create notification push service",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.66,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-007",
+        "mention": "containerize microservices with Docker",
+        "canonical": "setup Docker containerization pipeline",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.67,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-008",
+        "mention": "author automated test suite for login API",
+        "canonical": "write unit tests for auth endpoints",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.7,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-009",
+        "mention": "transfer user accounts table to Postgres DB",
+        "canonical": "migrate user schema to PostgreSQL",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.73,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-010",
+        "mention": "resolve authentication token expiration issue",
+        "canonical": "fix session token timeout bug",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.72,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-011",
+        "mention": "setup in-memory Redis cache for sessions",
+        "canonical": "configure Redis caching layer",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.67,
+        "verdict": "TP (Correct Match)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-012",
+        "mention": "add API throttling to prevent abuse",
+        "canonical": "implement rate limiting on public endpoints",
+        "ground_truth": true,
+        "predicted": true,
+        "confidence": 0.55,
+        "verdict": "TP (Correct Match)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-013",
+        "mention": "fix user onboarding crash bug",
+        "canonical": "design user onboarding wireframes",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.0,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-014",
+        "mention": "test backend server performance",
+        "canonical": "deploy backend server to staging",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.0,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-015",
+        "mention": "write documentation for payment API",
+        "canonical": "build payment gateway API",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.44,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-016",
+        "mention": "disable notification push service",
+        "canonical": "create notification push service",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.49,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-017",
+        "mention": "drop legacy database tables",
+        "canonical": "optimize database query indexing",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.1,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-018",
+        "mention": "implement OAuth2 logout endpoint",
+        "canonical": "implement OAuth2 SSO Login Module",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.0,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-019",
+        "mention": "monitor authentication traffic",
+        "canonical": "refactor authentication middleware",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.28,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-020",
+        "mention": "design desktop analytics chart",
+        "canonical": "design mobile navigation bar",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.47,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": true
+      },
+      {
+        "pair_id": "PAIR-021",
+        "mention": "refund customer payment transaction",
+        "canonical": "test payment gateway integration",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.19,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-022",
+        "mention": "patch CVE security vulnerabilities",
+        "canonical": "review security audit report",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.18,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-023",
+        "mention": "teardown staging environment",
+        "canonical": "setup staging environment",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.0,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-024",
+        "mention": "import user metrics from analytics",
+        "canonical": "export user metrics to CSV",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.0,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      },
+      {
+        "pair_id": "PAIR-025",
+        "mention": "audit employee network access",
+        "canonical": "configure firewall port rules",
+        "ground_truth": false,
+        "predicted": false,
+        "confidence": 0.07,
+        "verdict": "TN (Correct Distinction)",
+        "requires_review": false
+      }
+    ]
+  },
+  "pipeline_benchmarks": {
+    "task_extraction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "denominator": "TP=5, FP=0, FN=0 (Total=5)"
+    },
+    "state_transitions": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9474,
+      "denominator": "TP=9, FP=1, FN=0 (Total=7)"
+    },
+    "deadline_accuracy": {
+      "accuracy": 1.0,
+      "denominator": "4/4 normalized deadlines"
+    },
+    "dependency_linking": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "denominator": "TP=2, FP=2, FN=0 (Total=2)"
+    },
+    "evidence_grounding": {
+      "accuracy": 1.0,
+      "denominator": "17/17 grounded quotes"
+    },
+    "contradiction_detection": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "denominator": "TP=1, FP=0, FN=0 (Total=1)"
+    },
+    "current_state_reconstruction": {
+      "accuracy": 1.0,
+      "denominator": "3/3 verified final states"
+    },
+    "risk_detection": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75,
+      "denominator": "TP=3, FP=2, FN=0 (Total=3 labelled risks)"
+    }
+  }
+}

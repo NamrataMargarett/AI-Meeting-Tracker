@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Meeting Action Tracker — Master Technical Integration Specification</title>
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #111827;
+      --accent-color: #06b6d4;
+      --accent-green: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-rose: #f43f5e;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border-color: #1f2937;
+      --code-bg: #030712;
+    }
+    @media print {
+      body { background-color: #ffffff !important; color: #111827 !important; padding: 0 !important; }
+      .card, code, pre { border-color: #e5e7eb !important; background-color: #f9fafb !important; color: #111827 !important; }
+      .no-print { display: none !important; }
+      .page-break { page-break-before: always; }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      margin: 0;
+      padding: 30px 20px;
+      line-height: 1.6;
+    }
+    .container { max-width: 950px; margin: 0 auto; }
+    .header { border-bottom: 2px solid var(--border-color); padding-bottom: 20px; margin-bottom: 30px; }
+    h1 { color: #ffffff; font-size: 26px; margin-top: 0; }
+    .subtitle { color: var(--accent-color); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+    .card { background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 22px; margin-bottom: 25px; }
+    h2 { color: var(--accent-color); font-size: 18px; margin-top: 0; border-bottom: 1px solid var(--border-color); padding-bottom: 10px; }
+    h3 { color: #e5e7eb; font-size: 15px; margin-top: 20px; }
+    table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 12px; }
+    th, td { border: 1px solid var(--border-color); padding: 9px 11px; text-align: left; }
+    th { background-color: #1f2937; color: var(--accent-color); font-weight: 600; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background-color: var(--code-bg); border: 1px solid var(--border-color); border-radius: 8px; }
+    code { padding: 2px 6px; color: #38bdf8; font-size: 12px; }
+    pre { padding: 15px; overflow-x: auto; font-size: 12px; color: #e2e8f0; }
+    .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; font-family: monospace; }
+    .badge-cyan { background-color: rgba(6, 182, 212, 0.15); color: #22d3ee; border: 1px solid #0891b2; }
+    .badge-emerald { background-color: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid #059669; }
+    .badge-amber { background-color: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid #d97706; }
+    .btn-print { background: linear-gradient(135deg, #06b6d4, #2563eb); color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 14px; float: right; shadow: 0 4px 14px rgba(6, 182, 212, 0.4); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button onclick="window.print()" class="btn-print no-print">🖨️ Download as PDF / Print Document</button>
+    <div class="header">
+      <div class="subtitle">AI Meeting Action Tracker — Master Specification v2.0</div>
+      <h1>Master Technical Integration & Shared Parameters Guide</h1>
+      <p style="color: var(--text-muted); font-size: 13px;">
+        Complete Single-Source-of-Truth Document for FastAPI Backend, PostgreSQL/SQLite, Whisper STT, Multi-Agent LLM, Neo4j Graph, and QA/Deployment Teams.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="card">
+      <h2>1. Core Research Focus & End-to-End Workflow</h2>
+      <p><strong>Research Core</strong>: <em>Temporal reconstruction of project-task states from information distributed across multiple meetings.</em></p>
+      <pre><code>Meeting 1 (Task Assigned)  -->  Meeting 2 (In Progress)  -->  Meeting 3 (Blocked)  -->  Meeting 4 (Completed)</code></pre>
+      <ol style="font-size: 13px; color: var(--text-main);">
+        <li>User Session & Project Workspace Setup (Roles: Owner, Admin, Manager, Member, Viewer).</li>
+        <li>Meeting Submission (Audio or Transcript).</li>
+        <li>Whisper Speech-to-Text Transcription & Speaker Diarization.</li>
+        <li>Multi-Agent Task Extraction (Tasks, Owners, Deadlines, Decisions, Progress, Blockers, Dependencies).</li>
+        <li>Task Identity Resolution (pgvector embedding matching across meetings).</li>
+        <li>Temporal Task History Reconstruction (Preserves all historical state changes).</li>
+        <li>Neo4j Knowledge Graph Memory Commitment.</li>
+        <li>Human-in-the-Loop Review Screen (Interactive edit & confirmation).</li>
+      </ol>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="card">
+      <h2>2. Enforced Shared Parameters & Enums (Strict Spelling)</h2>
+      <p style="font-size: 13px; color: #f87171;">⚠️ <strong>STRICT SPELING & CASE REQUIREMENT</strong>: Do NOT alter or rename these strings in Backend or AI models.</p>
+      
+      <h3>2.1 Task Status Values (TaskStatus)</h3>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 15px 0;">
+        <span class="badge badge-cyan">"Assigned"</span>
+        <span class="badge badge-cyan">"In Progress"</span>
+        <span class="badge badge-amber">"Delayed"</span>
+        <span class="badge badge-amber">"Blocked"</span>
+        <span class="badge badge-emerald">"Completed"</span>
+        <span class="badge badge-cyan">"Reopened"</span>
+      </div>
+
+      <h3>2.2 Application Access Roles (ProjectRole)</h3>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 15px 0;">
+        <span class="badge badge-emerald">"Project Owner"</span>
+        <span class="badge badge-cyan">"Admin"</span>
+        <span class="badge badge-cyan">"Project Manager"</span>
+        <span class="badge badge-cyan">"Member"</span>
+        <span class="badge badge-amber">"Viewer"</span>
+      </div>
+
+      <h3>2.3 AI Uncertainty Fallback Strings</h3>
+      <ul>
+        <li>Missing / Unclear Task Owner: <code>"Not identified"</code> (or <code>"Unknown"</code>)</li>
+        <li>Missing / Unmentioned Deadline: <code>"Not specified"</code></li>
+      </ul>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="card page-break">
+      <h2>3. Exact JSON Data Schemas</h2>
+
+      <h3>3.1 Task Entity (Task)</h3>
+      <pre><code>{
+  "task_id": "TSK-101",
+  "project_id": "PRJ-101",
+  "task_name": "Implement OAuth2 SSO Login Module",
+  "owner": "Rahul Sharma",
+  "deadline": "2026-09-22",
+  "status": "Completed",
+  "meeting_id": "MTG-004",
+  "meeting_date": "2026-09-19",
+  "description": "Build secure Google/GitHub OAuth2 authentication with JWT tokens.",
+  "dependencies": ["Backend User Auth Endpoint v1", "JWT Secret Key Config"]
+}</code></pre>
+
+      <h3>3.2 Task Temporal History Entry (TaskHistoryEntry)</h3>
+      <pre><code>{
+  "task_id": "TSK-101",
+  "meeting_id": "MTG-003",
+  "meeting_date": "2026-09-16",
+  "previous_status": "In Progress",
+  "new_status": "Blocked",
+  "update_description": "Work blocked because backend user auth endpoint is missing."
+}</code></pre>
+
+      <h3>3.3 AI Meeting Analysis Payload (MeetingAnalysis)</h3>
+      <pre><code>{
+  "meeting_id": "MTG-001",
+  "meeting_title": "Sprint Kickoff Sync",
+  "meeting_date": "2026-09-10",
+  "participants": ["Rahul Sharma", "Priya Patel", "Alex Rivera", "Kavita Roy"],
+  "extracted_tasks": [
+    {
+      "extraction_id": "EXT-101",
+      "task_name": "Implement OAuth2 SSO Login Module",
+      "identified_owner": "Rahul Sharma",
+      "deadline": "2026-09-22",
+      "proposed_status": "Assigned",
+      "confidence_score": 95,
+      "needs_review": false,
+      "matched_existing_task_id": "TSK-101",
+      "confirmed": false,
+      "meeting_id": "MTG-001"
+    },
+    {
+      "extraction_id": "EXT-102",
+      "task_name": "Setup Initial Vector Indexing Schema",
+      "identified_owner": "Not identified",
+      "deadline": "Not specified",
+      "proposed_status": "Assigned",
+      "confidence_score": 65,
+      "needs_review": true,
+      "matched_existing_task_id": null,
+      "confirmed": false,
+      "meeting_id": "MTG-001"
+    }
+  ],
+  "decisions": ["Adopt OAuth2 with JWT"],
+  "progress_updates": ["Rahul completed PKCE auth flow locally"],
+  "blockers": ["Backend Auth endpoint returns 404"],
+  "dependencies": ["TSK-101 depends on Backend User Auth Endpoint v1"],
+  "status": "Pending Review"
+}</code></pre>
+
+      <h3>3.4 Neo4j Knowledge Graph Payload</h3>
+      <pre><code>{
+  "nodes": [
+    { "id": "prj-101", "label": "Nexus AI Core Gateway", "type": "project" },
+    { "id": "mtg-001", "label": "MTG-001: Kickoff Sync", "type": "meeting" },
+    { "id": "tsk-101", "label": "TSK-101: OAuth2 SSO Module", "type": "task", "status": "Completed" },
+    { "id": "own-rahul", "label": "Rahul Sharma", "type": "owner" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "prj-101", "target": "mtg-001", "label": "HAS_MEETING" },
+    { "id": "e5", "source": "mtg-001", "target": "tsk-101", "label": "IDENTIFIED" },
+    { "id": "e8", "source": "mtg-004", "target": "tsk-101", "label": "COMPLETED" },
+    { "id": "e11", "source": "tsk-101", "target": "own-rahul", "label": "ASSIGNED_TO" }
+  ]
+}</code></pre>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="card page-break">
+      <h2>4. API Endpoint Contracts & Mapping Table</h2>
+      <p style="font-size: 13px; color: var(--text-muted);">
+        <strong>Base URL</strong>: <code>http://localhost:8000/api/v1</code> &nbsp;|&nbsp; 
+        <strong>Header</strong>: <code>Authorization: Bearer &lt;token&gt;</code> &nbsp;|&nbsp;
+        <strong>Date Format</strong>: <code>YYYY-MM-DD</code>
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Target Feature</th>
+            <th>Method</th>
+            <th>Endpoint Path</th>
+            <th>Payload / Input</th>
+            <th>Target Module</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Sign In</strong></td><td><code>POST</code></td><td><code>/api/v1/auth/login</code></td><td><code>{ email, password }</code></td><td>Member 2 (Backend)</td></tr>
+          <tr><td><strong>Sign Up</strong></td><td><code>POST</code></td><td><code>/api/v1/auth/register</code></td><td><code>{ full_name, email, password }</code></td><td>Member 2 (Backend)</td></tr>
+          <tr><td><strong>Fetch Meetings</strong></td><td><code>GET</code></td><td><code>/api/v1/meetings</code></td><td>Bearer Auth Header</td><td>Member 2 (Backend)</td></tr>
+          <tr><td><strong>Upload Audio</strong></td><td><code>POST</code></td><td><code>/api/v1/meetings/upload</code></td><td>FormData (file, title, date)</td><td>Member 2 & 3 (Backend/AI)</td></tr>
+          <tr><td><strong>Process AI</strong></td><td><code>POST</code></td><td><code>/api/v1/meetings/:id/process</code></td><td>None</td><td>Member 3 (AI/ML)</td></tr>
+          <tr><td><strong>Get Analysis</strong></td><td><code>GET</code></td><td><code>/api/v1/meetings/:id/analysis</code></td><td>None</td><td>Member 3 (AI/ML)</td></tr>
+          <tr><td><strong>Commit Graph</strong></td><td><code>POST</code></td><td><code>/api/v1/meetings/:id/commit-graph</code></td><td>None</td><td>Member 2 & 3 (Backend/Neo4j)</td></tr>
+          <tr><td><strong>Fetch Tasks</strong></td><td><code>GET</code></td><td><code>/api/v1/tasks</code></td><td>None</td><td>Member 2 (Backend)</td></tr>
+          <tr><td><strong>Task History</strong></td><td><code>GET</code></td><td><code>/api/v1/tasks/:id/history</code></td><td>None</td><td>Member 2 & 3 (Backend/AI)</td></tr>
+          <tr><td><strong>Fetch Graph</strong></td><td><code>GET</code></td><td><code>/api/v1/projects/:id/graph</code></td><td>None</td><td>Member 2 & 3 (Neo4j Cypher)</td></tr>
+          <tr><td><strong>Invite Member</strong></td><td><code>POST</code></td><td><code>/api/v1/projects/:id/invite</code></td><td><code>{ email, role }</code></td><td>Member 2 (Backend)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="card">
+      <h2>5. Teammate Checklists</h2>
+      
+      <h3>Member 2 — Backend & Database Checklist</h3>
+      <ul>
+        <li>Deploy FastAPI server at <code>http://localhost:8000/api/v1</code> with CORS enabled.</li>
+        <li>Create PostgreSQL migrations matching <code>User</code>, <code>Project</code>, <code>ProjectMember</code>, <code>Meeting</code>, <code>Task</code>, <code>TaskHistoryEntry</code> schemas.</li>
+        <li>Implement JWT token authentication middleware.</li>
+      </ul>
+
+      <h3>Member 3 — AI/ML Checklist</h3>
+      <ul>
+        <li>Implement Whisper STT & Speaker Diarization producing formatted transcripts <code>[MM:SS] Speaker: Utterance</code>.</li>
+        <li>Extract tasks directly from speech. Fallback to <code>"Not identified"</code> for missing owners; <code>"Not specified"</code> for missing deadlines.</li>
+        <li>Run pgvector similarity matching against existing task embeddings for Task Identity Resolution across sequential meetings.</li>
+        <li>Construct Neo4j nodes (<code>:Project</code>, <code>:Meeting</code>, <code>:Task</code>, <code>:Owner</code>) and edges (<code>HAS_MEETING</code>, <code>IDENTIFIED</code>, <code>COMPLETED</code>, <code>ASSIGNED_TO</code>).</li>
+      </ul>
+
+      <h3>Member 4 — Testing & Deployment Checklist</h3>
+      <ul>
+        <li>Create Docker Compose config running FastAPI (`8000`), PostgreSQL (`5432`), and Neo4j (`7474`/`7687`).</li>
+        <li>Execute E2E tests for the full user journey: <code>Login → Create Project → Upload Audio → AI Extraction → Review Screen → Graph Update</code>.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
